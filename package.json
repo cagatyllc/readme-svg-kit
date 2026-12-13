@@ -1,0 +1,63 @@
+{
+  "name": "readme-svg-kit",
+  "version": "1.0.0",
+  "description": "Turn any command's colored output into an animated SVG terminal for your README. Banners and stat cards too. No recording, no dependencies.",
+  "keywords": [
+    "readme",
+    "svg",
+    "terminal",
+    "ansi",
+    "cli",
+    "demo",
+    "screenshot",
+    "banner",
+    "github",
+    "documentation",
+    "animated-svg",
+    "typescript"
+  ],
+  "author": "Çağatay Lüleci <cagatay@otoemsal.com> (https://github.com/cagatyllc)",
+  "license": "MIT",
+  "homepage": "https://github.com/cagatyllc/readme-svg-kit#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cagatyllc/readme-svg-kit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/cagatyllc/readme-svg-kit/issues"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "readme-svg": "dist/bin.js",
+    "readme-svg-kit": "dist/bin.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "assets": "npm run build && node dist/bin.js build",
+    "prepare": "npm run build",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build",
+    "demo": "node examples/demo.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "fast-xml-parser": "^5.0.0",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

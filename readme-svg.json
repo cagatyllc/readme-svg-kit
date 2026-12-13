@@ -1,0 +1,161 @@
+{
+  "outDir": "assets",
+  "images": [
+    {
+      "type": "banner",
+      "out": "banner.svg",
+      "title": "readme-svg-kit",
+      "subtitle": "Animated terminal demos, banners and stat cards for your README",
+      "tags": [
+        "one command",
+        "pure SVG",
+        "zero dependencies"
+      ],
+      "theme": "neon",
+      "pattern": "grid",
+      "height": 280
+    },
+    {
+      "type": "terminal",
+      "out": "demo.svg",
+      "run": "node examples/demo.mjs",
+      "command": "npm run demo",
+      "title": "~/readme-svg-kit",
+      "theme": "github-dark",
+      "cols": 64,
+      "animate": true
+    },
+    {
+      "type": "terminal",
+      "out": "demo-static.svg",
+      "run": "node examples/demo.mjs",
+      "command": "npm run demo",
+      "title": "~/readme-svg-kit",
+      "theme": "github-dark",
+      "cols": 64
+    },
+    {
+      "type": "card",
+      "out": "card.svg",
+      "title": "readme-svg-kit",
+      "subtitle": "What you get in one install",
+      "theme": "midnight",
+      "stats": [
+        {
+          "label": "Runtime deps",
+          "value": "0"
+        },
+        {
+          "label": "Themes",
+          "value": "13"
+        },
+        {
+          "label": "Tests",
+          "value": "79"
+        },
+        {
+          "label": "Node",
+          "value": "≥ 18"
+        }
+      ]
+    },
+    {
+      "type": "terminal",
+      "out": "themes/github-dark.svg",
+      "run": "node examples/tests.mjs",
+      "command": "node examples/tests.mjs",
+      "title": "github-dark",
+      "theme": "github-dark",
+      "cols": 46
+    },
+    {
+      "type": "terminal",
+      "out": "themes/github-light.svg",
+      "run": "node examples/tests.mjs",
+      "command": "node examples/tests.mjs",
+      "title": "github-light",
+      "theme": "github-light",
+      "cols": 46
+    },
+    {
+      "type": "terminal",
+      "out": "themes/dracula.svg",
+      "run": "node examples/tests.mjs",
+      "command": "node examples/tests.mjs",
+      "title": "dracula",
+      "theme": "dracula",
+      "cols": 46
+    },
+    {
+      "type": "terminal",
+      "out": "themes/nord.svg",
+      "run": "node examples/tests.mjs",
+      "command": "node examples/tests.mjs",
+      "title": "nord",
+      "theme": "nord",
+      "cols": 46
+    },
+    {
+      "type": "terminal",
+      "out": "themes/monokai.svg",
+      "run": "node examples/tests.mjs",
+      "command": "node examples/tests.mjs",
+      "title": "monokai",
+      "theme": "monokai",
+      "cols": 46
+    },
+    {
+      "type": "terminal",
+      "out": "themes/solarized-dark.svg",
+      "run": "node examples/tests.mjs",
+      "command": "node examples/tests.mjs",
+      "title": "solarized-dark",
+      "theme": "solarized-dark",
+      "cols": 46
+    },
+    {
+      "type": "banner",
+      "out": "banners/sunset.svg",
+      "title": "weekend-project",
+      "subtitle": "pattern: waves",
+      "theme": "sunset",
+      "pattern": "waves",
+      "width": 600,
+      "height": 170
+    },
+    {
+      "type": "banner",
+      "out": "banners/ocean.svg",
+      "title": "api-client",
+      "subtitle": "pattern: dots, align: left",
+      "theme": "ocean",
+      "pattern": "dots",
+      "align": "left",
+      "width": 600,
+      "height": 170
+    },
+    {
+      "type": "banner",
+      "out": "banners/forest.svg",
+      "title": "green-thumb",
+      "subtitle": "theme: forest",
+      "tags": [
+        "tag",
+        "another"
+      ],
+      "theme": "forest",
+      "width": 600,
+      "height": 170
+    },
+    {
+      "type": "banner",
+      "out": "banners/paper.svg",
+      "title": "plain-and-simple",
+      "subtitle": "theme: paper, pattern: none",
+      "theme": "paper",
+      "pattern": "none",
+      "width": 600,
+      "height": 170
+    }
+  ]
+}
